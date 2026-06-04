@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Kyrillos 👋
 
-<!--
-**keromohsen7/keromohsen7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programming Student at WE Applied Technology School, Assiut.
 
-Here are some ideas to get you started:
+## Skills
+- HTML
+- CSS
+- JavaScript (Basic)
+- Bootstrap
+- WordPress
+- Microsoft Office
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Front-End Development
+- Responsive Web Design
+- WordPress Customization
+
+## Projects
+You can find my web development projects and practice work in my repositories.
+
+## Contact
+📧 kero.mohsen774@gmail.com
+📍 Assiut, Egypt
